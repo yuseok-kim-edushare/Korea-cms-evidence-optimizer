@@ -8,9 +8,9 @@
     <PackageVersion Include="NAudio.Lame" Version="2.1.0" />
     <PackageVersion Include="System.Drawing.Common" Version="11.0.1" />
     <PackageVersion Include="PDFtoImage" Version="6.1.0" />
-    <PackageVersion Include="bblanchon.PDFium.Linux" Version="161.0.8218" />
-    <PackageVersion Include="bblanchon.PDFium.macOS" Version="161.0.8218" />
-    <PackageVersion Include="bblanchon.PDFium.Win32" Version="161.0.8218" />
+    <PackageVersion Include="bblanchon.PDFium.Linux" Version="162.0.8230" />
+    <PackageVersion Include="bblanchon.PDFium.macOS" Version="162.0.8230" />
+    <PackageVersion Include="bblanchon.PDFium.Win32" Version="162.0.8230" />
     <PackageVersion Include="SkiaSharp" Version="4.159.0" />
     <PackageVersion Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.159.0" />
     <PackageVersion Include="SkiaSharp.NativeAssets.Win32" Version="4.159.0" />
